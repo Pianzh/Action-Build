@@ -1071,6 +1071,31 @@ jobs:
             set_config "CONFIG_NETFILTER_XT_TARGET_REJECT=y"
             set_config "CONFIG_NETFILTER_XT_TARGET_LOG=y"
             set_config "CONFIG_NETFILTER_XT_MATCH_RECENT=y"
+            # USB serial and CDC-ACM drivers (built-in for AnyKernel3 Image)
+            set_config "CONFIG_USB_SERIAL=y"
+            set_config "CONFIG_USB_SERIAL_GENERIC=y"
+            set_config "CONFIG_USB_SERIAL_CH341=y"
+            set_config "CONFIG_USB_SERIAL_CP210X=y"
+            set_config "CONFIG_USB_SERIAL_FTDI_SIO=y"
+            set_config "CONFIG_USB_SERIAL_PL2303=y"
+            set_config "CONFIG_USB_ACM=y"
+            # Filesystems (NTFS3 / ISO9660 / UDF / SquashFS / CIFS)
+            set_config "CONFIG_NTFS3_FS=y"
+            set_config "CONFIG_NTFS3_LZX_XPRESS=y"
+            set_config "CONFIG_NTFS3_FS_POSIX_ACL=y"
+            set_config "CONFIG_ISO9660_FS=y"
+            set_config "CONFIG_JOLIET=y"
+            set_config "CONFIG_UDF_FS=y"
+            set_config "CONFIG_SQUASHFS=y"
+            set_config "CONFIG_SQUASHFS_XZ=y"
+            set_config "CONFIG_SQUASHFS_ZSTD=y"
+            set_config "CONFIG_SQUASHFS_LZ4=y"
+            set_config "CONFIG_CIFS=y"
+            # KVM / container networking and NBD
+            set_config "CONFIG_VHOST_NET=y"
+            set_config "CONFIG_BLK_DEV_NBD=y"
+            set_config "CONFIG_IPVLAN=y"
+            set_config "CONFIG_VXLAN=y"
           fi
 
           # IPSET & IPv6_NAT & TTL配置*
